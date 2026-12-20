@@ -1,10 +1,10 @@
-package com.learn.sd.cxb;
+package com.uka.shop;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class CxbApplicationTests {
+class UkaApplicationTests {
 
 	@Test
 	void contextLoads() {
